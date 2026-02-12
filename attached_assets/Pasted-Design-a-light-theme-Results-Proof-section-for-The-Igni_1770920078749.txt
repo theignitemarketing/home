@@ -1,0 +1,232 @@
+Design a light-theme Results / Proof section for The Ignite Marketing homepage titled “Proven Results in [LOCATION]’s Toughest Markets”. Keep the same background system as previous sections, but make this section look visually distinct by using “Result Spotlight” case-study cards (not the same glass card style used above).
+
+1) Background (KEEP SAME)
+
+Base: #FFFFFF → #FAFAFC
+
+Soft wash (5–10%): top-left Blue #4EB5E6, bottom-right Purple #725EA2
+
+Optional micro-noise 2–3%
+✅ Do not change this background.
+
+2) Distinct Visual Style (Make it different from above)
+
+Instead of pure glass cards + left accent bars, use:
+
+Solid white cards with gradient top border + soft shadow
+
+Result badge as a pill (high contrast) placed top-right
+
+Industry icon/avatar circle top-left
+
+Footer trust strip inside card (“✅ Verified Results”)
+
+Optional: subtle background pattern behind cards (thin dots/lines in #DED9DA at low opacity)
+
+This gives a “case study” feel and avoids looking like the Services section.
+
+3) Layout
+Option A (3 Cards layout – primary)
+
+12-column grid
+
+Section header on top (left aligned)
+
+3 cards in a row (desktop), 1 column stack (mobile)
+
+Card gap: 18–22px
+
+Vertical padding: 84–110px
+
+Option B (Table layout – optional)
+
+If a table is already designed, place below the cards or replace cards.
+
+4) Section Header (Exact Copy)
+H2 (exact)
+
+Proven Results in [LOCATION]’s Toughest Markets
+
+Size: 34–40px
+
+Weight: 800
+
+Color: #050505
+
+Marker highlight: use Lime #B3D46C at 12–18% opacity (different from previous sections where Blue/Purple dominated)
+
+Paragraph (exact)
+
+We don’t do one-size-fits-all. The Ignite Marketing engineers specific growth engines for industries where trust and ROI matter most.
+
+Size: 16–18px
+
+Line-height: 1.6
+
+Color: #2B2B2B
+
+Optional micro line under paragraph (small):
+Verified, performance-backed outcomes — not vanity metrics.
+
+5) Industry Cards — NEW Card Style (Different from earlier)
+Shared Card Style (distinct)
+
+Background: solid white #FFFFFF (no heavy blur)
+
+Border: 1px #DED9DA low opacity
+
+Radius: 20–24px
+
+Shadow: soft but more defined than glass cards
+
+Top border: 4px gradient strip (brand)
+
+Padding: 20–24px
+
+Inside layout:
+
+Top row: industry icon/avatar (left) + result badge pill (right)
+
+Title
+
+Body text
+
+Footer trust strip
+
+Result Badge Pill (top-right)
+
+Height: 28–32px, radius 999px
+
+Text: bold, 12–13px
+
+Background uses tinted accent (8–12% opacity)
+
+Text uses the accent color
+
+Footer Trust Strip
+
+A mini bar at bottom inside the card:
+
+Background: rgba(222,217,218,0.25) or very light tint
+
+Text: ✅ Verified Results
+
+Include tiny shield/check icon in Blue #4EB5E6
+
+Card 1: Luxury Real Estate (HNWIs)
+
+Badge: +315% Qualified Leads
+Title: Luxury Real Estate
+Text: High-intent Google Ads + geo-focused Meta campaigns targeting HNWIs—built a high-value sales pipeline.
+Footer: ✅ Verified Results
+Accent Treatment:
+
+Top border gradient: Purple #725EA2 → Blue #4EB5E6
+
+Badge tint: Purple 10–12%
+
+Card 2: Premium Aesthetic Clinic
+
+Badge: CPA Reduced by 60%
+Title: Premium Aesthetic Clinic
+Text: Patient acquisition funnel that fills calendars with consistent bookings—optimized end-to-end.
+Footer: ✅ Verified Results
+Accent Treatment:
+
+Top border gradient: Orange #F1A353 → Pink #E160A3
+
+Badge tint: Orange 10–12%
+
+Card 3: Direct-to-Consumer Brand
+
+Badge: 8.5x ROAS at Scale
+Title: Direct-to-Consumer Brand
+Text: Scaled spend while protecting profitability using TikTok + Meta performance creatives.
+Footer: ✅ Verified Results
+Accent Treatment:
+
+Top border gradient: Lime #B3D46C → Blue #4EB5E6
+
+Badge tint: Lime 10–12%
+
+6) Option B — Table Layout (if already designed)
+
+Create a clean, minimal table with subtle row separators (NOT heavy boxed table):
+
+Table Style
+
+Background: white
+
+Row separators: #DED9DA at low opacity
+
+Left column bold (industry)
+
+Right column muted (result)
+
+Small accent dot per row using brand colors (alternate)
+
+Rows (exact)
+
+Real Estate — AED X+ sales pipeline via HNWI targeting
+
+Healthcare — 100+ bookings in 30 days
+
+E-commerce — 8.5x ROAS while scaling spend
+
+Education — 450+ enrollments at lower CPA
+
+Tech/SaaS — <$25 cost per qualified demo
+
+Luxury — positioning for top 1% spending power
+
+7) Animation (Same existing Ignite feel, but tailored)
+
+Keep animations smooth (no bounce), consistent with previous sections:
+
+Section entry
+
+Header fade-up:
+
+opacity 0 → 1, y +18px → 0, blur 6px → 0
+
+450–550ms easeOut
+
+Cards reveal (stagger)
+
+Each card:
+
+opacity 0 → 1
+
+y +18px → 0
+
+scale 0.985 → 1
+
+420–520ms
+
+Stagger: 90–120ms
+
+Badge pop-in (micro)
+
+Result badge pill pops slightly after card appears:
+
+scale 0.92 → 1, 180–220ms
+
+Hover interaction (distinct)
+
+Hover: card lifts (-4px) + top border gradient becomes slightly brighter
+
+Footer trust strip tint becomes slightly stronger (subtle)
+
+Reduced motion
+
+Remove blur + scale, keep simple fades
+
+8) Accessibility
+
+Text: #050505 headings, #2B2B2B body
+
+Ensure badge text contrast is strong
+
+Focus ring for interactive cards: 2px Blue #4EB5E6
+
+Maintain AA contrast
