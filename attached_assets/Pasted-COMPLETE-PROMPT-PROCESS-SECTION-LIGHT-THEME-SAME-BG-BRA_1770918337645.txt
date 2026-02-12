@@ -1,0 +1,231 @@
+COMPLETE PROMPT — PROCESS SECTION (LIGHT THEME + SAME BG + BRAND COLORS + ANIMATION)
+
+Design a premium, high-trust Process section for The Ignite Marketing homepage titled “The Blueprint to Market Leadership”. Keep the same existing Ignite layout and interaction style (clean, enterprise, smooth animations). This section must follow the same light-theme background system as the previous sections and use brand colors as subtle accents, not loud fills.
+
+1) Theme + Background (KEEP SAME)
+
+Theme: Light
+
+Base background: #FFFFFF → #FAFAFC
+
+Soft wash (5–10% opacity):
+
+Top-left tint: Blue #4EB5E6
+
+Bottom-right tint: Purple #725EA2
+
+Optional micro-noise texture: 2–3%
+✅ Do not change this background.
+
+2) Layout (Same existing design)
+
+Use a 12-column grid with a balanced layout that matches your current process design:
+
+Desktop layout option (recommended)
+
+Left: Process intro + vertical step list (5 steps)
+
+Right: Large visual/illustration panel OR step highlight card (changes with active step)
+
+Container width: 1200–1280px
+
+Vertical padding: 84–110px
+
+Column gap: 48–64px
+
+Mobile
+
+Stack: header → steps → visual panel (or hide visual and keep clean step cards)
+
+3) Section Header (Exact Copy)
+H2 (exact)
+
+The Blueprint to Market Leadership
+
+Size: 34–40px
+
+Weight: 800
+
+Line-height: 1.2
+
+Color: #050505
+
+Add subtle marker highlight behind the H2 (12–18% opacity) using Purple #725EA2 (slightly different from Services where Blue was dominant)
+
+Paragraph (exact)
+
+A proven, data-backed methodology we use to take businesses in [LOCATION] from stagnation to predictable growth.
+
+Size: 16–18px
+
+Line-height: 1.6
+
+Color: #2B2B2B
+
+Max width: 620–720px
+
+4) 5-Step Process Blocks (Same design, premium UI)
+
+Use interactive step blocks in a clean vertical list (like your existing process section):
+Each step appears as a glass card or a list row with:
+
+Step number badge
+
+Step title
+
+1–2 line description
+
+Active state highlight
+
+Shared Step Card / Row Style
+
+Background: rgba(255,255,255,0.78) + blur (light glass)
+
+Border: #DED9DA low opacity
+
+Radius: 18–22px (if cards) OR 14–16px (if rows)
+
+Padding: 16–20px
+
+Gap between steps: 12–16px
+
+Title color: #050505
+
+Description: #2B2B2B
+
+Number badge: 28–34px circle, bold number, subtle tint background
+
+Step Accent Strategy (slight color progression)
+
+Give each step its own accent (small left bar + number badge tint) to communicate progression:
+
+Strategic Audit & Blueprinting — Accent Blue #4EB5E6
+Text: We diagnose before we prescribe—funnel audit, competitor intelligence, and a roadmap tied to revenue targets.
+
+Ecosystem Engineering — Accent Purple #725EA2
+Text: Before ads, we build the infrastructure—tracking (GA4/CRM), offer alignment, and conversion layer.
+
+Precision Launch — Accent Pink #E160A3
+Text: We launch across Google, Meta, and Search systems with high-intent targeting—no “awareness fluff.”
+
+Algorithmic Optimization — Accent Orange #F1A353
+Text: Daily performance monitoring, creative iteration, bid tuning—cut waste, increase lead quality.
+
+Scaling & Revenue Intelligence — Accent Lime #B3D46C
+Text: We scale what works with bottom-line reporting—revenue impact, not vanity metrics.
+
+✅ Accent usage must remain subtle: thin left bar (3–4px), small icon dot, and number badge tint (10–12% opacity background).
+
+5) Right-Side Visual Panel (Same existing design feel)
+
+On desktop, place a large rounded panel that supports the steps:
+
+Option A (Recommended): “Active Step Detail Panel”
+
+Shows the currently active step (title + 2–3 supporting bullets)
+
+Includes a small illustration or icon in the step’s accent color
+
+Background: rgba(255,255,255,0.72) + blur
+
+Radius: 24–28px
+
+Border: #DED9DA low opacity
+
+Add subtle internal gradient bloom (very light) using current step accent
+
+Option B: Illustration / Blueprint Graphic
+
+A “blueprint / system map” style graphic with thin lines and nodes
+
+Use Blue + Purple as primary lines, with small nodes in other accents
+
+6) Interaction + Animation System (Match existing Ignite animations)
+
+Use the same smooth premium animation behavior (no bounce).
+
+Section entry (on scroll into view)
+
+Header (H2 + paragraph):
+
+Start: opacity 0, y +18px, blur 6px
+
+End: opacity 1, y 0, blur 0
+
+Duration: 450–550ms, easeOut
+
+H2 marker highlight draws in:
+
+Width 0% → 100%
+
+Duration: 600ms
+
+Delay: +120ms
+
+Steps reveal (stagger)
+
+Each step row/card:
+
+Start: opacity 0, y +18px, scale 0.985
+
+End: opacity 1, y 0, scale 1
+
+Duration: 420–520ms
+
+Stagger: 80–110ms per step
+
+Active step behavior (same design pattern)
+
+Default active step = Step 1 when section enters view
+
+On hover/click (or on scroll position), active step updates:
+
+Active step border becomes slightly stronger
+
+Left accent bar becomes fully visible
+
+Right panel content crossfades
+
+Right panel transition (when active step changes)
+
+Crossfade + slight slide:
+
+Out: opacity 1 → 0, y 0 → +8px (150–200ms)
+
+In: opacity 0 → 1, y +8px → 0 (220–280ms)
+
+Keep motion subtle and fast
+
+Hover micro-interactions
+
+Step hover: lift -2px + border slightly clearer
+
+Number badge: tiny glow in step accent color (very subtle)
+
+Motion accessibility
+
+Respect prefers-reduced-motion:
+
+Disable blur and drifting accents
+
+Reduce translate distance to 6–8px
+
+Keep simple fades
+
+7) Responsive rules (Mobile)
+
+Turn steps into stacked cards
+
+Remove right-side panel OR move it below steps
+
+Keep titles 16–18px, descriptions 14–16px
+
+Maintain strong contrast (text never on bright gradients)
+
+8) Accessibility
+
+Ensure keyboard focus states on clickable steps (2px focus ring Blue #4EB5E6)
+
+Maintain AA contrast for all text
+
+If steps are interactive, use ARIA attributes: aria-selected, role="tablist" / role="tab" pattern (optional but ideal)
